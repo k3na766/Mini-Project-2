@@ -1,0 +1,180 @@
+body{
+font-family:'Courier New', Courier, monospace;
+}
+.header{
+    
+    font-weight:lighter;
+    text-transform:none;
+    text-align: center;
+}
+
+img{
+    width:600px;
+    border-radius: 20px;
+    
+}
+
+@media(max-width:966px){
+    img{
+        width:350px;
+    }
+    .profile{
+        flex-wrap: wrap;
+    
+    }
+    .cont{
+        flex-wrap:wrap;
+    }
+
+    input{
+        width: 300px;
+    max-width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+}
+textarea{
+    width:320px;
+    max-width: 320px;
+    padding-top: 10px;
+    height: 100px;
+    border-radius: 10px;
+}
+    
+     .t2{
+        display: none;
+     }
+    
+}
+
+.profile{
+    display: flex;
+    margin: 20px;
+    align-content: center;
+    justify-content: center;
+    margin-top: 50px;
+    
+
+}
+.t1{
+    display: block;
+    text-align: center;
+    margin-top: 40px;
+    margin-left: 20px;
+    text-transform:uppercase
+}
+
+.card{
+    display: inline-block;
+    border-style: solid;
+    border-color: black;
+    border-radius: 10px;
+    border-width: 1px;
+    width: 300px;
+    height: 300px;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: darkcyan;
+    cursor: pointer;
+    
+
+}
+
+.card:hover{
+    background-color: rgb(181, 235, 252);
+    
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+    
+}
+
+.cont{
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: auto;
+   
+    align-content: center;
+    justify-content: center;
+
+    
+    
+
+    
+}
+
+.container{
+    display: block;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+.form{
+    display:grid;
+    
+    gap: 30px;
+    align-content: center;
+    justify-content: center;
+    background-color:darkcyan;
+    padding: 50px;
+    border-radius: 10px;
+    margin: 20px;
+    
+}
+
+input{
+    display: inline;
+    max-width: 500px;
+    min-width: 100px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+textarea{
+    width:520px;
+    padding-top: 10px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50px;
+    background-color: rgb(181, 235, 252);
+    
+}
+
+h2{
+    text-align: center;
+}
+
+.footer{
+    display: flex;
+    gap:20px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
+@media(max-width:600px){
+    .footer{
+        flex-wrap: wrap;
+    }
+
+     input{
+        width: 200px;
+    max-width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+textarea{
+    width:220px;
+    max-width: 320px;
+    padding-top: 10px;
+    height: 100px;
+    border-radius: 10px;
+}
+}
